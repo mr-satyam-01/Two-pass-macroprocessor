@@ -23,7 +23,7 @@ MiniMacro is a simple, modern GUI-based macro processor simulator built using Py
 
 ## How to Run
 ```bash
-python -m src.main
+python3 -m src.main
 ```
 
 ## Folder Structure
