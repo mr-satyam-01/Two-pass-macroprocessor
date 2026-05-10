@@ -1,0 +1,10 @@
+[21:49:36] [INFO] Starting Pass 1...
+[21:49:36] [INFO] Detected MACRO: SQUARE with 1 parameters.
+[21:49:36] [INFO] MEND reached for MACRO: SQUARE.
+[21:49:36] [INFO] Detected MACRO: MESSAGE with 1 parameters.
+[21:49:36] [INFO] MEND reached for MACRO: MESSAGE.
+[21:49:36] [SUCCESS] Pass 1 finished successfully.
+[21:49:38] [INFO] Starting Pass 2...
+[21:49:38] [INFO] Expanding MACRO: SQUARE
+[21:49:38] [INFO] Expanding MACRO: MESSAGE
+[21:49:38] [SUCCESS] Pass 2 finished successfully.
